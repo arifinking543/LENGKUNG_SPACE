@@ -1,0 +1,23 @@
+LENGKUNG SPACE - CARA MENGAKSES
+
+Isi folder (hanya sedikit file): index.html | jalankan.py | assets/ (logo, foto, buku.html, game.html) | video/lengkung.mp4
+
+A. Di laptop/PC
+   1. Ekstrak zip.
+   2. Buka terminal/CMD di folder itu:  python jalankan.py   (butuh Python 3)
+   3. Buka http://localhost:8000 di Chrome/Edge.
+
+B. Di HP/tablet lewat Wi-Fi yang sama dengan laptop
+   Jalankan  python jalankan.py  di laptop, lihat IP laptop (Windows: ipconfig), lalu di HP buka  http://IP-LAPTOP:8000
+
+C. Online lewat GitHub Pages (tanpa watermark)
+   1. Buat repository PUBLIC di github.com (misalnya lengkung-space).
+   2. Klik "uploading an existing file", seret SEMUA isi folder hasil ekstrak
+      (index.html, jalankan.py, folder assets, folder video). File sedikit, jadi upload lewat browser cukup.
+   3. Commit changes.
+   4. Settings > Pages > Source: Deploy from a branch > Branch main, folder /(root) > Save.
+   5. Tunggu 1-2 menit. Link: https://USERNAME.github.io/lengkung-space/
+
+D. Google Sites: setelah online (langkah C), Sisipkan > Sematkan > Dengan URL > tempel link.
+
+Catatan: video (video/lengkung.mp4) berkualitas 720p. Mau kualitas lebih tinggi? Timpa file itu dengan video lain bernama sama.
